@@ -1,5 +1,5 @@
 function main(string, substring, posicao) {
-    const  arrayString = string.split('');
+    const arrayString = string.split('');
 
     for (let i = 0; i <= string.length; i ++){
         if (posicao.includes(i)){
