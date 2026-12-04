@@ -25,12 +25,8 @@ class Pilot {
     }
 
     adicionarMaisUm() {
-        if (this.aniversario.getMonth() < 9) {
-            return (this.aniversario.getMonth() + 1);
-        } else{
-            return (this.aniversario.getMonth() + 1);
-        }
-    }
+        this.aniversario.getMonth() < 9 ? (this.aniversario.getMonth() + 1) : (this.aniversario.getMonth() + 1)
+    }   // this.aniversario.getMonth() < 9 ? return (this.aniversario.getMonth() + 1) : return (this.aniversario.getMonth() + 1)
 }
 
 
