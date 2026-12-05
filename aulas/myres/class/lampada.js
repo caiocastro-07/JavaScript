@@ -12,10 +12,12 @@ class lampadaInteligente{
     }
 
     mudarCor(cor){
-        console.log('A cor da lampada mudou para ' + cor)
+        this.corLampada = cor
+        console.log('A cor da lampada mudou para ' + this.corLampada)
     }
     desligar() {
         console.log('A lampada foi desligada')
+        this.lampadaLigada = false
     }
     
 }
