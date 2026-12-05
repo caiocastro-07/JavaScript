@@ -14,6 +14,7 @@ def conta_letra(nome: str):
 
 
     return "n" if igual == False else "s"
+
         
 
 
