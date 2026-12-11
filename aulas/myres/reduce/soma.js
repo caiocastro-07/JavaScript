@@ -1,6 +1,7 @@
 const numeros = [1, 2, 3, 5, 62, 9]
 
 const soma = numeros.reduce((acc, i) => acc + i, 0)
+
 const fruta = ['maçã', 'banana', 'maçã', 'laranja', 'banana', 'maçã']
 
 const ocorrencia = fruta.reduce((acc /* varivavel que comeca em 0 */, fruta /*indice que percorre o array */) => {
