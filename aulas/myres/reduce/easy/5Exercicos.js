@@ -76,10 +76,16 @@ console.log(maisLongo)
 //================================================================
 const names = ['Ana', 'Bruno', 'Amanda', 'Carlos', 'André', 'Beatriz'];
 
-const comA = names.reduce((acc, indice) => {
-    if ('A'.includes(indice)){
-        acc + indice
+const comA = verificaA(names)
+function verificaA(names){
+    const nomesComA =[]
+    for (let i = 0; i < names.length; i ++){
+        if (names[i][0] === "A"){
+            nomesComA.push(names[i])
+        }
     }
-}, []);
+    return nomesComA
+
+}
 
 console.log(comA)
