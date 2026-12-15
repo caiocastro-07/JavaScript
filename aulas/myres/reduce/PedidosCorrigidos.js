@@ -163,8 +163,3 @@ console.log("17 - Indexado IDs:", Object.keys(indexadoPorId));
 console.log("18 - Achatado:", achatado);
 console.log("19 - Total PIX:", totalPix.toFixed(2));
 console.log("20 - Média tempo:", (mediaTempo.soma / mediaTempo.qtd).toFixed(2));
-
-
-
-
-
