@@ -6,45 +6,45 @@ class Coordenadas{
     }
 
 verificaEstacao() {
-    let estacao = '';
+    
     const c = this.cordenadas
     switch (true) {
         case c[0] > 0 && c[1] > 0 && c[2] > 0:
-            estacao = "Alfa";
-            break;
+            return "Alfa";
         case c[0] > 0 && c[1] > 0 && c[2] < 0:
-            estacao = "Beta";
-            break;
+            return  "Beta";
+            ;
         case c[0] > 0 && c[1] < 0 && c[2] > 0:
-            estacao = "Gama";
-            break;
+            return "Gama";
+            ;
         case c[0] > 0 && c[1] < 0 && c[2] < 0:
-            estacao = "Delta";
-            break;
+            return "Delta";
+            ;
         case c[0] < 0 && c[1] > 0 && c[2] > 0:
-            estacao = "Epsilon";
-            break;
+            return "Epsilon";
+            ;
         case c[0] < 0 && c[1] > 0 && c[2] < 0:
-            estacao = "zeta";
-            break;
+            return "zeta"
+            ;
         case c[0] < 0 && c[1] < 0 && c[2] > 0:
-            estacao = "Sigma";
-            break;
+            return "Sigma";
+            ;
         case c[0] < 0 && c[1] < 0 && c[2] < 0:
-            estacao = "Omega";
-            break;
+            return "Omega";
+            
+        }
+        
     }
-    return estacao;
-}   
     verificarDistancia(){
-     return Math.sqrt(this.cordenadas.reduce((acc, indice) => acc + indice ** 2, 0));
-    }   
-
+        return Math.sqrt(this.cordenadas.reduce((acc, indice) => acc + indice ** 2, 0));
+    }
 }
 
 const entradaUm = new Coordenadas([37, 42, 15])
+const entradaDois = new Coordenadas([-9, -9, -5])
 
 console.log(entradaUm.verificaEstacao())
 console.log(entradaUm.verificarDistancia())
 
-
+console.log(entradaDois.verificaEstacao())
+console.log(entradaDois.verificarDistancia())
