@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exercicio de objetos</title>
+</head>
+<body>
+    <form action="" class="form" method="get">
+        <p> nome: <input type="text" class="nome"></p>
+        <p> sobrenome: <input type="text" class="sobrenome"></p>
+        <p> pese: <input type="text" class="peso"></p>
+        <p> altura: <input type="text" class="altura"></p>
+        <button> enviar </button>
+    </form>
+
+    <div class="resultado"></div>
+    
+</body>
+<script>
+    function meuEscopo(){
+        const form = document.querySelector('.form')
+        const resultado = document.querySelector('.resultado')
+
+        const pessoas = []
+
+        function receberEveto(evento){
+            evento.preventDefault();
+
+            const nome = form.querySelector('.nome')
+            const sobrenome = form.querySelector('.sobrenome')
+            const peso = form.querySelector('.peso')
+            const altura = form.querySelector('.altura')
+
+            pessoas.push({
+                nome: nome.value, 
+                sobrenome: sobrenome.value,
+                peso: peso.value,
+                altura: altura.value
+            });
+            console.log(pessoas)
+
+            resultado.innerHTML += `<p> ${nome.value} ${sobrenome.value} ${peso.value} ${altura.value}</p>`
+        }
+
+        form.addEventListener('submit', receberEveto)
+    }
+    meuEscopo();
+
+</script>
+</html>
