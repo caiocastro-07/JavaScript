@@ -4,7 +4,6 @@ const configuracoes = {
     notificacoes: "ativadas"
 }
 const newInvertObeject = inverterObjeto(configuracoes)
-
 console.log(newInvertObeject)
 function inverterObjeto(configuracoes){
     const objInvertido = {
