@@ -3,12 +3,15 @@ const configuracoes = {
     idioma: "pt-BR",
     notificacoes: "ativadas"
 }
-inverterObjeto(configuracoes)
+const newInvertObeject = inverterObjeto(configuracoes)
 
+console.log(newInvertObeject)
 function inverterObjeto(configuracoes){
-    const objInvertido = {}
-    for (let i = 0; i < configuracoes.length; i++) {
-        objInvertido
-        
+    const objInvertido = {
+
     }
+    for (const [chave, valor] of Object.entries(configuracoes)) {
+        objInvertido[valor] = chave
+    }
+    return objInvertido
 }
