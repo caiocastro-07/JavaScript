@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="container">
+        <h1> <strong>Tabela IMC</strong> </h1>
+        <div class="descricao">
+                <p>Menos que 18,5<br>
+                    Entre 18,5 e 24,9<br>
+                    Entre 25 e 29,9<br>
+                    Entre 30 e 34,9 <br>
+                    Entre 35 e 39,9 <br>
+                    Mais do que 40 <br>
+                </p>
+                <p>Abaixo do peso <br>
+                    Peso normal <br>
+                    Sobrepeso <br>
+                    Obesidade I <br>
+                    Obesidade II <br>
+                    Obesidade III <br>
+                </p>
+        </div>
+        <div class="adicionar-dados">
+            <h1><strong>CALCULE SEU IMC</strong></h1>
+            <p> digite seu peso: <input type="number" id="peso"></p>
+            <p>digite sua altura: <input type="number" id="altura"></p>
+            <button onclick="calcular()">calcular</button>
+        </div>
+        <div class="resultado">
+
+        </div>
+    </section>
+</body>
+    <script>
+function calcular() {
+    const peso = Number(document.querySelector('#peso').value);
+    const altura = Number(document.querySelector('#altura').value);
+
+    const imc = calcularImc(peso, altura);
+    const idealOuNao = calcularPesoIdeal(imc);
+
+    document.querySelector('.resultado').textContent =
+        `IMC: ${imc.toFixed(1)} — ${idealOuNao}`;
+}
+
+function calcularImc(peso, altura) {
+    return peso / (altura ** 2);
+}
+
+function calcularPesoIdeal(imc) {
+    let mensagem = '';
+    if (imc < 18.5) {
+        mensagem = "Você está abaixo do peso!";
+    } else if (imc < 25) {
+        mensagem = "Você está no peso ideal!";
+    } else if (imc < 30) {
+        mensagem = "Você está com sobrepeso!";
+    } else if (imc < 35) {
+        mensagem = "Você está com Obesidade I";
+    } else if (imc < 40) {
+        mensagem = "Você está com Obesidade II";
+    } else {
+        mensagem = "Você está com Obesidade III";
+    }
+    return mensagem;
+}   
+    </script>
+</html>
