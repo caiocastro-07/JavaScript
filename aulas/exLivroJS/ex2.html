@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>convertendo para o total de horas</title>
+</head>
+<body>
+    
+</body>
+<script>
+    var Dias = Number(prompt('Informe o total de dias: '))
+    var horas = Number(prompt('informe as horas: '))
+
+    var horasTotais = (Dias * 24) + horas
+    alert(`Total de horas: ${horasTotais}`)
+
+    var numeroPrinciapl = Number(prompt("informe um nuemro: "))
+    alert(`vizinhos: ${numeroPrinciapl - 1} ${numeroPrinciapl + 1}`)
+
+
+    var valorDaPizaa = Number(prompt("informe o valor da pizza: "))
+    var clientes = Number(prompt('informe a quantidade do clientes: '))
+    alert(`O valor para cada cliente é de: ${(valorDaPizaa / clientes).toFixed(2)}`)
+
+    var precoTotal = Number(prompt('informe o valor do produto:'))
+    alert(`valor total ${(precoTotal).toFixed(2)} \nvalor à vista: ${(precoTotal - (precoTotal * 0.10)).toFixed(2)} \nem até 3x: ${(precoTotal / 3).toFixed(2)}`)
+
+    var notaUm = Number(prompt('informe a nota da primeira prova:'))
+    var notaDois = Number(prompt('informe a nota da segunda prova:'))
+    alert(`Primeira nota: ${(notaUm).toFixed(1)} \nnota dois: ${(notaDois).toFixed(1)} \nMedia: ${((notaUm + notaDois) / 2).toFixed(1)}`)
+</script>
+</html>
