@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farmacia</title>
+</head>
+<body>
+
+    <h1>Farmacia JS</h1>
+    <p>Nome do medicamento: <input type="text" id="inNome-medicamento"></p>
+    <p>Preço: R$ <input type="number" name="preco-medicamento" id="inPreco-medicamento"></p>
+    <button id="mostrar-promo" onclick="verificarPromocao()">Mostrar promoção</button>
+    
+    <p id="outNome-promocao"></p>
+    <p id="desconto"></p>
+</body>
+<script>
+function verificarPromocao(){
+    var valorMedicamento = parseFloat(document.querySelector("#inPreco-medicamento").value);
+    var nomeMedicamento = document.getElementById("inNome-medicamento").value;
+
+    document.querySelector("#outNome-promocao").textContent = `Promoção de ${nomeMedicamento}`;
+    document.querySelector("#desconto").textContent = `Leve dois por: R$ ${Math.floor(valorMedicamento * 2).toFixed(2)}`;
+}   
+</script>
+</html>
