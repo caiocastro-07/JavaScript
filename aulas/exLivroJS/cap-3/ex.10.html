@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media</title>
+</head>
+<body>
+    <h1>Calculador de Media JS</h1>
+    <p>digite seu nome completo: <input type="text" id="nome"></p>
+    <p>digite a primeira nota: <input type="number" id="nota-um"></p>
+    <p>digite a segunda nota: <input type="number" id="nota-dois"></p>
+    <button id="butao-media" onclick="calcularMedia()">calcular Media</button>
+
+    <h3 id="mensagem-aprovacao"></h3>
+    
+</body>
+<script>
+var aprovacao = document.querySelector("#mensagem-aprovacao");
+aprovacao.addEventListener("click", calcularMedia);
+
+function calcularMedia() {
+    var notaUm = Number(document.querySelector("#nota-um").value);
+    var notaDois = Number(document.querySelector("#nota-dois").value);
+    var nome = document.querySelector("#nome").value;
+    var media = (notaUm + notaDois) / 2;
+    var el = document.querySelector("#mensagem-aprovacao");
+
+    if (media >= 7.0) {
+        el.textContent = `Parabéns ${nome}! Você está aprovado! Sua média é: ${media.toFixed(1)}`;
+        el.style.color = "blue";
+    } else if (media >= 5) {
+        el.textContent = `Você ficou abaixo da média! Sua média é: ${media.toFixed(1)}`;
+        el.style.color = "yellow";
+    } else {
+        el.textContent = `Você está reprovado! Sua média é: ${media.toFixed(1)}`;
+        el.style.color = "red";
+    }
+}   
+</script>
+</html>
