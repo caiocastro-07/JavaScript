@@ -12,6 +12,6 @@ function calcularTempo(v){
     } else if (v >= 1.75 && v < 3 ){
         return `Tempo: 60 minutos \nTroco: ${(v - Math.floor(v)).toFixed(2)}`
     } else {
-        return `Tempo: 120 minutos (maximo)`
+        return `Tempo: 120 minutos (maximo) \nTroco:  ${(v - 3)}`
     }
 }
