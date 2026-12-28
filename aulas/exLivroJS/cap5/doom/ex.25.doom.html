@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>chinchila</title>
+</head>
+<body>
+    <form>
+        <h1>Chinchila JS</h1>
+        <p>Dgiite a quantidade inicial de chichilas: <input type="number" id="inNumberChin" required></p>
+        <p>Digite a quantidade de anos: <input type="number" id="inAnos" required></p>
+        <input type="submit" value="mostrar resultado" id="btResultado">
+
+        <h3 id="outResp"></h3>
+    </form>
+    <script>
+    const frm = document.querySelector("form");
+    const resp = document.querySelector("h3");
+
+    frm.addEventListener("submit", (e) => {
+        e.preventDefault(); 
+        const chin = Number(frm.inNumberChin.value);
+        const anos = Number(frm.inAnos.value);
+
+        let respo = ""; 
+        let num = chin;
+
+        for (let i = 0; i < anos; i++) {
+            respo += `${i + 1}° ano: ${num} Chinchilas.<br>`;
+            num *= 3;
+        }
+
+        resp.innerHTML = respo; 
+    });   
+    </script>
+</body>
+</html>

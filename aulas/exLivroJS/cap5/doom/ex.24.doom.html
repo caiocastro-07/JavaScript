@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fuitas</title>
+</head>
+<body>
+    <form>
+        <h1>FRUTAS JS</h1>
+        <p>Digite o nome de alguma fruta: <input type="text" id="inFruta" required></p>
+        <p>Digite um numero: <input type="number" id="inNum" required></p>
+        <input type="submit" value="Mostrar resultado" id="btResultado">
+
+        <h3 id="outResultado"></h3>
+    </form>
+    <script>
+        const frm = document.querySelector("form")
+        const resp = document.querySelector("h3")
+
+        frm.addEventListener("submit", (e) => {
+            e.preventDefault()
+            const num = Number(frm.inNum.value)
+            const fruta = frm.inFruta.value
+
+            let respo = ''
+            for (let i = 0; i < num; i++) {
+                if (i !== 0) {
+                    respo+= ' * ' + fruta;
+                } else {
+                    respo += fruta
+                }
+
+            }
+            resp.innerText = respo
+        })
+    </script>
+</body>
+</html>
