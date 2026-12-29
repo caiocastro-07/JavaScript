@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Numero perfeito</title>
+</head>
+<body>
+    <form >
+        <h1>Numero perfeito</h1>
+        <p> Digite um numero: <input type="number" required id="inNum"></p>
+        <input type="submit" id="btSub">
+        <h3 id="resp"></h3>
+    </form>
+    <script>
+        const frm = document.querySelector("form")
+        const resp = document.querySelector("h3")
+
+        frm.addEventListener("submit", (e) => {
+            e.preventDefault()
+            const num = Number(frm.inNum.value)
+            let respo
+            for (let i = 0; i < num - 1; i++) {
+                if(num % i === 0){
+                    respo += ', ' + i;
+                }
+            }
+            resp.innerText = respo
+        })
+    </script>
+</body>
+</html>
