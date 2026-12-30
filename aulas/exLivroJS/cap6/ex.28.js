@@ -17,7 +17,7 @@ while (true) {
         const idade = Number(prompt("digite a idade da criança: "))
         if (idade > 12) {
             console.log("Idade não permitida para entrar no parquinho!\n")
-        } else {
+        }else {
             kids.push({ nome, idade })
         }
     } else if (opcoes === 2) {
