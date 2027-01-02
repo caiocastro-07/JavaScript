@@ -19,7 +19,8 @@ if (clubes.length % 2 !== 0) {
 } else {
     // 3) Montar tabela: primeiro x último, segundo x penúltimo...
     console.log("\nTabela de jogos:");
+    
     for (let i = 0; i < clubes.length / 2; i++) {
-        console.log(`${clubes[i]} x ${clubes[clubes.length - 1 - i]}`);
-    }
-}   
+        console.log(`${clubes[i]} X ${clubes[clubes.length - 1 - i]}`)
+        
+    }}
